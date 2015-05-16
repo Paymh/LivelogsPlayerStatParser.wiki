@@ -5,13 +5,15 @@ Livelogs Statistic Parser generates an excel output when given one or more logs.
 # How to Use
 
 Upon opening the program you will be presented with this menu -  
-![](http://i.imgur.com/ItJWKsS.png)
-
+![](http://i.imgur.com/ItJWKsS.png)   
+<sub>Subject to change</sub>   
+   
 Each log must be entered into the top textbox labelled Log URL. Once completed you must enter the appropriate weighting for this log. Weighting is used to calculate the average later on in the output and can be worked out as 1 / amount of logs per map. There should usually be 2 logs per map in Officials or 1 log in Pugs/Lobbies, therefore for Officials a weighting of 0.5 would be used and for Pugs/Lobbies a weighting of 1 used.
 
 Then to finish adding the log press Parse Log and it will get added to the list like below - 
-![](http://gyazo.com/091e8a669153262291f87701fc2f97d9)
-
+![](http://i.imgur.com/fA1iUzT.png)
+<sub>Subject to change</sub>   
+   
 From here you have the option to Export this log to Excel by using the Export button or continue to add logs using the aforementioned method. Furthermore, by selecting the check box next to a log and clicking Remove Selected it will remove a log from the list, or by clicking Clear History will remove all logs from the list.
 
 # How Averages are Calculated
