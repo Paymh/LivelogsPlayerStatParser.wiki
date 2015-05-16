@@ -12,5 +12,8 @@ Each log must be entered into the top textbox labelled Log URL. Once completed y
 Then to finish adding the log press Parse Log and it will get added to the list like below - 
 ![](http://i.imgur.com/C9E2PUI.png)
 
-From here you have the option to Export this log to Excel by using the Export button or continue to add logs using the aforementioned method. Furthermore, by selecting the check box next to a log and clicking Remove Selected it will remove a Log from the list, or by clicking Clear History will remove all Logs from the list.
+From here you have the option to Export this log to Excel by using the Export button or continue to add logs using the aforementioned method. Furthermore, by selecting the check box next to a log and clicking Remove Selected it will remove a log from the list, or by clicking Clear History will remove all logs from the list.
 
+# How Averages are Calculated
+
+Weighting plays a big role in calculation of averages, therefore it's crucial you enter the correct weighting when adding logs or the averages will be wrong. Despite this some statistics **do not** use weighting such as the percentages. This is due to Livelogs using more than one log per map, therefore weighting is not used on these values to prevent incorrect averages being calculated.
