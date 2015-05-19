@@ -1,6 +1,6 @@
 # Overview
 
-Livelogs Statistic Parser generates an excel output when given one or more logs. The aim is to speed up calculations for users who want to display statistics per match / player as graphs or do write-ups regarding a match/s.
+Livelogs Statistic Parser generates an excel output when given one or more logs. It uses web scraping of the inputted log URLs to generate statistics for each log. The aim is to speed up calculations for users who want to display statistics per match / player as graphs or do write-ups regarding a match/s.
 
 # How to Use
 
